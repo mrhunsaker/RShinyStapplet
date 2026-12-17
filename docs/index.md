@@ -59,3 +59,9 @@ The suite emphasizes keyboard navigation, ARIA semantics, screen-reader descript
 - [Issues and feature requests](https://github.com/mrhunsaker/RShinyStapplet/issues)
 
 Statistical outputs are educational aids. Users remain responsible for checking assumptions, selecting an appropriate procedure, and interpreting results in the context of their study.
+
+## Developer and module guides
+
+- [Applet and module guide](module-guide.md)
+- [Detailed module reference](module-reference.md)
+- [Accessibility features](https://github.com/mrhunsaker/RShinyStapplet/blob/main/Accessibility_Features.md)
