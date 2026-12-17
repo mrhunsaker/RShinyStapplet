@@ -1,0 +1,6 @@
+site_name: RShinyStapplet
+site_description: Initial project documentation.
+repo_url: https://github.com/mrhunsaker/RShinyStapplet
+
+theme:
+  name: catppuccin
