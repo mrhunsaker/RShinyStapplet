@@ -2,7 +2,7 @@
 
 An accessible collection of interactive R Shiny applets for teaching and exploring introductory statistics and probability. The suite combines calculators, statistical procedures, simulations, classroom activities, and exportable results.
 
-[Source repository](https://github.com/mrhunsaker/RShinyStapplet) · [Detailed module help](https://github.com/mrhunsaker/RShinyStapplet/blob/main/help.md)
+[Source repository](https://github.com/mrhunsaker/RShinyStapplet) · [Detailed module help](module-reference.md) · [Original help file](https://github.com/mrhunsaker/RShinyStapplet/blob/main/help.md)
 
 ## What is included
 
