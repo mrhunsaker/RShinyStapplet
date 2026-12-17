@@ -65,3 +65,10 @@ Statistical outputs are educational aids. Users remain responsible for checking 
 - [Applet and module guide](module-guide.md)
 - [Detailed module reference](module-reference.md)
 - [Accessibility features](https://github.com/mrhunsaker/RShinyStapplet/blob/main/Accessibility_Features.md)
+
+
+## Developer and module guides
+
+- [Applet and module guide](module-guide.md)
+- [Detailed module reference](module-reference.md)
+- [Accessibility features](https://github.com/mrhunsaker/RShinyStapplet/blob/main/Accessibility_Features.md)
