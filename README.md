@@ -551,3 +551,8 @@ Distributed under the Apache 2.0 License. See `LICENSE` text below for more info
    See the License for the specific language governing permissions and
    limitations under the License.
 ```
+
+
+## Automated validation
+
+The `.github/workflows/r-validation.yml` workflow parses the R source files on pushes and pull requests to `main`. This is a syntax gate, not a substitute for launching each Shiny module, checking reactive behavior, validating statistical calculations against reference cases, or testing keyboard and screen-reader interaction. Those checks remain manual until module-level regression tests are added.
